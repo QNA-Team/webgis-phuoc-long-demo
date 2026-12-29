@@ -1,0 +1,1 @@
+import{i as e}from"./rolldown-runtime-9C0vUP4u.js";import{ha as t}from"../js/index-DugwN-B8.js";var n=e(t(),1);function r(){let[e,t]=(0,n.useState)(window.innerHeight-190);return(0,n.useEffect)(()=>{let e=()=>{t(window.innerHeight-190)};return window.addEventListener(`resize`,e),()=>{window.removeEventListener(`resize`,e)}},[]),e}export{r as t};
